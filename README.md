@@ -1,1 +1,1 @@
-# ai-hackathon
+# ecoroute-greenprompt
